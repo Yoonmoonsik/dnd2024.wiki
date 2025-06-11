@@ -1,5 +1,3 @@
-Wizard
-
 ![](https://github.com/yoonmoonsick/dnd2024/blob/master/%EC%95%84%EC%9D%B4%EC%BD%98/ClassIcons%20300/hotbar%20140/Wizard.png?raw=true)
 
 - Level 12: Spell Mastery
