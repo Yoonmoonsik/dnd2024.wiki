@@ -1,1 +1,1 @@
-Home
+[Home](https://github.com/yoonmoonsick/dnd2024/wiki)
