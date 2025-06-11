@@ -6,4 +6,5 @@
     - [Armorer](https://github.com/yoonmoonsick/dnd2024/wiki/Armorer)
     - [Artillerist](https://github.com/yoonmoonsick/dnd2024/wiki/Artillerist)
     - [Battle Smith](https://github.com/yoonmoonsick/dnd2024/wiki/Battle-Smith)
+  - [Barbarian](https://github.com/yoonmoonsick/dnd2024/wiki/Barbarian)
 - [Races](https://github.com/yoonmoonsick/dnd2024/wiki/Races)
