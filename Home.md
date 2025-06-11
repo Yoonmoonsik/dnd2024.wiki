@@ -17,3 +17,14 @@
   - https://github.com/yoonmoonsick/dnd2024/blob/master/README.md
 - 자세한 변경 내용은 아래에서 확인할 수 있습니다.
   - https://github.com/yoonmoonsick/dnd2024/commits/master/
+
+## Credit
+
+- Ideas for Druid features
+  - ChefReg https://www.nexusmods.com/baldursgate3/mods/13575
+- Chniese Translation
+  - woodheader https://www.nexusmods.com/baldursgate3/mods/14703, https://mod.io/g/baldursgate3/m/dnd-phb-2024-all-in-one-chs
+- French Translation
+  - gpayerdcu https://www.nexusmods.com/baldursgate3/mods/13470
+- Russian Translation
+  - HivyGreys https://next.nexusmods.com/profile/HivyGreys/mods
